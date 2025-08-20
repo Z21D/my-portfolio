@@ -35,10 +35,8 @@ const Hero = ({ darkMode }: { darkMode: boolean }) => {
     >
       <ParticlesBackground />
 
-      {/* Background Overlay */}
       <div className="absolute inset-0 z-0 bg-gradient-to-br from-indigo-500/30 via-blue-500/10 to-purple-700/10 blur-3xl opacity-70 animate-pulse pointer-events-none" />
 
-      {/* Hero Card */}
       <div className="z-10 backdrop-blur-xl bg-white/10 border border-white/20 rounded-2xl p-8 md:p-12 max-w-2xl shadow-2xl">
         <motion.h2
           initial={{ opacity: 0, y: -20 }}
@@ -55,10 +53,10 @@ const Hero = ({ darkMode }: { darkMode: boolean }) => {
           transition={{ duration: 1, delay: 0.5 }}
           className="text-lg md:text-xl text-gray-100 leading-relaxed"
         >
-          I'm a Computer Science student and full-stack web developer driven by purpose and precision. I build elegant digital experiences, lead teams, mentor peers, and bring ideas to life – from accessible front-ends to robust, tested systems.
+          I&apos;m a Computer Science student and full-stack web developer driven by purpose and precision.
+          I build elegant digital experiences, lead teams, mentor peers, and bring ideas to life &#8212; from accessible front-ends to robust, tested systems.
         </motion.p>
 
-        {/* Buttons */}
         <motion.div
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
@@ -76,7 +74,7 @@ const Hero = ({ darkMode }: { darkMode: boolean }) => {
           <motion.a
             whileHover={{ scale: 1.05 }}
             href="/Zaid_Hedaya_Resume2025.pdf"
-            download="Zaid_Hedaya_Resume2025.pdf"
+            download
             className="px-6 py-3 border border-white/30 bg-white/5 text-white rounded-lg shadow-md hover:bg-white/10 transition duration-300"
           >
             Download Resume 📄
