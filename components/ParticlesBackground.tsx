@@ -1,7 +1,6 @@
 "use client";
 
 import Particles from "@tsparticles/react";
-import { loadFull } from "tsparticles";
 import { useMemo } from "react";
 
 const ParticlesBackground = () => {
@@ -11,7 +10,7 @@ const ParticlesBackground = () => {
     particles: {
       number: {
         value: 60,
-        density: { enable: true, width: 800 }, // 'width' for newer versions
+        density: { enable: true, area: 800 },
       },
       color: { value: "#ffffff" },
       links: { enable: true, color: "#ffffff", distance: 150 },
