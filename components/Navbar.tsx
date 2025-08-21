@@ -1,17 +1,10 @@
-// 1. Improved Navbar with animated, rectangle-style links + 'Skills' link
 "use client";
 
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import Link from "next/link";
 
-const Navbar = ({
-  darkMode,
-  setDarkMode,
-}: {
-  darkMode: boolean;
-  setDarkMode: (val: boolean) => void;
-}) => {
+const Navbar = ({ darkMode, setDarkMode }: { darkMode: boolean; setDarkMode: (val: boolean) => void }) => {
   const [showModal, setShowModal] = useState(false);
 
   return (
@@ -23,7 +16,6 @@ const Navbar = ({
         className="fixed top-0 left-0 w-full z-50 backdrop-blur-lg bg-white/30 dark:bg-black/30 shadow-sm transition-colors"
       >
         <div className="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
-          {/* Logo + Name */}
           <div
             className="flex items-center space-x-3 cursor-pointer"
             onClick={() => setShowModal(true)}
@@ -33,12 +25,9 @@ const Navbar = ({
               alt="Zaid Hedaya"
               className="w-14 h-14 rounded-full object-cover border-2 border-white dark:border-gray-700 transition-transform hover:scale-105"
             />
-            <h1 className="text-2xl font-bold text-gray-800 dark:text-gray-100">
-              Zaid Hedaya
-            </h1>
+            <h1 className="text-2xl font-bold text-gray-800 dark:text-gray-100">Zaid Hedaya</h1>
           </div>
 
-          {/* Navigation Links */}
           <div className="hidden md:flex gap-4">
             {["about", "projects", "skills", "contact"].map((section) => (
               <Link
@@ -51,7 +40,6 @@ const Navbar = ({
             ))}
           </div>
 
-          {/* Dark Mode Toggle */}
           <motion.button
             whileHover={{ scale: 1.1 }}
             whileTap={{ scale: 0.9 }}
@@ -64,7 +52,6 @@ const Navbar = ({
         </div>
       </motion.nav>
 
-      {/* Modal with Enlarged Image */}
       <AnimatePresence>
         {showModal && (
           <motion.div
