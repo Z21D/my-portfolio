@@ -5,7 +5,7 @@ export default function ThankYou() {
     <div className="min-h-screen flex flex-col items-center justify-center bg-white dark:bg-black text-black dark:text-white px-6 text-center">
       <h1 className="text-4xl md:text-5xl font-bold mb-6">🎉 Thank You!</h1>
       <p className="text-lg md:text-xl mb-6">
-        Your message has been sent successfully. I'll get back to you soon.
+        Your message has been sent successfully. I&apos;ll get back to you soon.
       </p>
       <Link
         href="/"
